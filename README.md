@@ -14,7 +14,7 @@ The look is dark only: while it's on, the app draws dark even if it's set to lig
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install galaxy-theme --marketplace caa-98/galaxy-theme
+/plugin install galaxy-theme --marketplace caa-98/claude-galaxy-theme
 ```
 
 Answer `y` to add the marketplace, then press Enter to pick the user scope.
@@ -22,10 +22,10 @@ Answer `y` to add the marketplace, then press Enter to pick the user scope.
 From a shell:
 
 ```
-claude plugin install galaxy-theme --marketplace caa-98/galaxy-theme
+claude plugin install galaxy-theme --marketplace caa-98/claude-galaxy-theme
 ```
 
-In the desktop app, where `/plugin` doesn't run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `caa-98/galaxy-theme`, then **Add plugin**.
+In the desktop app, where `/plugin` doesn't run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `caa-98/claude-galaxy-theme`, then **Add plugin**.
 
 Then open a new session in the desktop app's Code tab. A user-scope install from a terminal also loads in the desktop app's local sessions.
 
@@ -48,7 +48,7 @@ claude plugin uninstall galaxy-theme
 Clone the repo, then start a session with the folder loaded:
 
 ```
-claude --plugin-dir <path-to>/galaxy-theme
+claude --plugin-dir <path-to>/claude-galaxy-theme
 ```
 
 To have every new desktop app session load the folder, set `CLAUDE_CODE_PLUGIN_DIRS` to its path in the `env` block of `~/.claude/settings.json`.

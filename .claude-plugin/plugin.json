@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Galaxy look for the Claude desktop app: night-violet palette, a slowly turning spiral galaxy, twinkling stars, quiet space ambience",
   "author": { "name": "caa-98", "url": "https://github.com/caa-98" },
-  "repository": "https://github.com/caa-98/galaxy-theme",
+  "repository": "https://github.com/caa-98/claude-galaxy-theme",
   "license": "MIT",
   "keywords": ["claude", "claude-code", "claude-desktop", "theme", "galaxy", "space"]
 }
