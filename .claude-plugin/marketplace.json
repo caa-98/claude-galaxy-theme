@@ -1,0 +1,5 @@
+{
+  "name": "galaxy-theme",
+  "owner": { "name": "caa-98" },
+  "plugins": [{ "name": "galaxy-theme", "source": "./" }]
+}
